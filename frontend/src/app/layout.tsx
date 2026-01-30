@@ -21,6 +21,10 @@ export const metadata: Metadata = {
   title: 'PaisaGuru Finance Capital - Your Trusted Financial Partner',
   description: 'Get the best loan deals for personal loans, business loans, and credit cards with competitive rates starting from 8.5% APR. Serving India with trust and excellence.',
   keywords: 'loans, personal loans, business loans, credit cards, financial services, india, paisa guru',
+  icons: {
+    icon: '/favicon.svg',
+    shortcut: '/favicon.svg',
+  },
 }
 
 export default function RootLayout({

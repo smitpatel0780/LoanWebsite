@@ -80,40 +80,63 @@ export default function BusinessLoansPage() {
           </p>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {loanTypes.map((type, index) => {
-              const Icon = getIcon(type.icon_name || 'HiBriefcase')
-              return (
-                <div key={type.id || index} className="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all">
-                  <div className="w-14 h-14 bg-green-100 rounded-xl flex items-center justify-center mb-4">
-                    <Icon className="text-green-600 text-2xl" />
-                  </div>
-                  <h3 className="font-display text-xl font-bold text-gray-900 mb-3">
-                    {type.title}
-                  </h3>
-                  <p className="text-gray-600 mb-4">{type.description}</p>
-                  <div className="text-green-600 font-semibold mb-6">Amount: {type.amount}</div>
-                  
-                  {/* Action Buttons */}
-                  <div className="flex gap-3">
-                    {type.link && (
-                      <a
-                        href={type.link}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="flex-1 bg-gradient-to-r from-green-600 to-green-700 text-white px-4 py-2 rounded-lg font-semibold text-center hover:shadow-lg transition-all text-sm"
-                      >
-                        Apply Now
-                      </a>
-                    )}
-                    <button
-                      onClick={() => setSelectedLoan(index)}
-                      className="flex-1 bg-white text-green-700 px-4 py-2 rounded-lg font-semibold text-center border-2 border-green-200 hover:bg-gray-50 transition-all text-sm"
-                    >
-                      Read More
-                    </button>
-                  </div>
-                </div>
-              )
-            })}
+  const Icon = getIcon(type.icon_name || 'HiBriefcase')
+
+  return (
+    <div
+      key={type.id || index}
+      className="relative bg-white p-8 pt-16 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2"
+    >
+      {/* FLOATING CENTER IMAGE */}
+      {type.image_url && (
+        <div className="absolute -top-8 left-1/2 -translate-x-1/2 z-10">
+          <div className="w-20 h-20 rounded-full overflow-hidden bg-white shadow-lg border-2 border-green-200 flex items-center justify-center">
+            <img
+              src={`${process.env.NEXT_PUBLIC_API_URL}/${type.image_url}`}
+              alt={type.title}
+              className="w-full h-full object-cover"
+            />
+          </div>
+        </div>
+      )}
+
+      {/* CONTENT */}
+      <h3 className="font-display text-xl font-bold text-gray-900 mb-3 text-center">
+        {type.title}
+      </h3>
+
+      <p className="text-gray-600 mb-4 text-center">
+        {type.description}
+      </p>
+
+      <div className="text-green-600 font-semibold mb-6 text-center">
+        Amount: {type.amount}
+      </div>
+
+      {/* ACTION BUTTONS */}
+      <div className="flex gap-3">
+        {type.link && (
+          <a
+            href={type.link}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex-1 bg-gradient-to-r from-green-600 to-green-700 text-white px-4 py-2 rounded-lg font-semibold text-center hover:shadow-lg transition-all text-sm"
+          >
+            Apply Now
+          </a>
+        )}
+
+        <button
+          onClick={() => setSelectedLoan(index)}
+          className="flex-1 bg-white text-green-700 px-4 py-2 rounded-lg font-semibold text-center border-2 border-green-200 hover:bg-gray-50 transition-all text-sm"
+        >
+          Read More
+        </button>
+      </div>
+    </div>
+  )
+})}
+
           </div>
         </div>
       </section>

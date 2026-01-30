@@ -10,7 +10,7 @@ const Testimonials = () => {
       role: 'Small Business Owner',
       image: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop',
       rating: 5,
-      text: 'LoanHub made it incredibly easy to get funding for my boutique expansion in Andheri. The process was smooth, and I received ₹8 lakhs within 48 hours. Highly recommend for any small business owner!',
+      text: 'PaisaGuru Finance Capital made it incredibly easy to get funding for my boutique expansion in Andheri. The process was smooth, and I received ₹8 lakhs within 48 hours. Highly recommend for any small business owner!',
     },
     {
       name: 'Rajesh Kumar',
@@ -24,7 +24,7 @@ const Testimonials = () => {
       role: 'Marketing Manager',
       image: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop',
       rating: 5,
-      text: 'The credit card approval was instant! Great rewards program and no hidden fees. The ₹3 lakh limit is perfect for my needs. LoanHub has become my go-to for all financial services.',
+      text: 'The credit card approval was instant! Great rewards program and no hidden fees. The ₹3 lakh limit is perfect for my needs. PaisaGuru Finance Capital has become my go-to for all financial services.',
     },
   ]
 
@@ -44,7 +44,7 @@ const Testimonials = () => {
             What Our <span className="bg-gradient-to-r from-primary-600 to-primary-800 bg-clip-text text-transparent">Customers Say</span>
           </h2>
           <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto">
-            Join thousands of satisfied customers who have achieved their financial goals with LoanHub.
+            Join thousands of satisfied customers who have achieved their financial goals with PaisaGuru Finance Capital.
           </p>
         </div>
 
